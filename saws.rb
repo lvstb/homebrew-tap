@@ -5,21 +5,21 @@
 class Saws < Formula
   desc "AWS SSO credentials, without the pain"
   homepage "https://github.com/lvstb/saws"
-  version "0.0.2"
+  version "0.0.3"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/lvstb/saws/releases/download/v0.0.2/saws_0.0.2_darwin_amd64.tar.gz"
-      sha256 "8e21d11a7016369064f510099acf445f121cd4dfbe97e562d80b66f8d01566b6"
+      url "https://github.com/lvstb/saws/releases/download/v0.0.3/saws_0.0.3_darwin_amd64.tar.gz"
+      sha256 "0bc8ff45b73545e5de8ebfcb668a603d3a55e4c36be3394e3d55dc88a383b761"
 
       def install
         bin.install "saws"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/lvstb/saws/releases/download/v0.0.2/saws_0.0.2_darwin_arm64.tar.gz"
-      sha256 "d4179279c9c20d892e6f6bf981d7adb14cb9a66f8b2e693203b8eec832b83436"
+      url "https://github.com/lvstb/saws/releases/download/v0.0.3/saws_0.0.3_darwin_arm64.tar.gz"
+      sha256 "e21eddc00c81b43f87702f4d7677770411cd8872d8748ed9e59a19dc559ab5a0"
 
       def install
         bin.install "saws"
@@ -29,15 +29,15 @@ class Saws < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/lvstb/saws/releases/download/v0.0.2/saws_0.0.2_linux_amd64.tar.gz"
-      sha256 "42ccc6a723ab678f21c4c93bd26cfa9dbd986298a7bd8a22aa52c730ec95c7c9"
+      url "https://github.com/lvstb/saws/releases/download/v0.0.3/saws_0.0.3_linux_amd64.tar.gz"
+      sha256 "ced6b6c66f6c287ad7403933a305be5a4983bbeaaaa600bfee85eb394b5db0c2"
       def install
         bin.install "saws"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/lvstb/saws/releases/download/v0.0.2/saws_0.0.2_linux_arm64.tar.gz"
-      sha256 "445f81bfc40fdc523e6927da5e3235b7ba4dde3c7e98e4520be7d853e7c4bb41"
+      url "https://github.com/lvstb/saws/releases/download/v0.0.3/saws_0.0.3_linux_arm64.tar.gz"
+      sha256 "7cd0f2152a5a89bf1f87a8238cc0255f99bde2a6212f60f76733c01c023e2715"
       def install
         bin.install "saws"
       end
